@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# New Relic Python Agent Configuration Template
+# Usage:
+#   cp newrelic.ini.example newrelic.ini
+#   Replace <YOUR_LICENSE_KEY> with your actual New Relic License Key.
+# ---------------------------------------------------------------------------
+
+[newrelic]
+# Required: Your New Relic ingest license key
+license_key = <YOUR_LICENSE_KEY>
+
+# Application name displayed in New Relic APM & Services
+app_name = hybrid-llm-gateway
+
+# Enable/disable monitoring
+monitor_mode = true
+
+# Logging settings (stdout or file path)
+log_file = stderr
+log_level = info
+
+# SSL / TLS
+ssl = true
+
+# AI Monitoring
+ai_monitoring.enabled = true
+
+# Distributed Tracing
+distributed_tracing.enabled = true
+
+# Custom Insights Events (used for LlmRouteMetrics)
+custom_insights_events.enabled = true
+custom_insights_events.max_samples_stored = 10000
+
+# Error Collector
+error_collector.enabled = true
+error_collector.ignore_status_codes = 404
+
+# High Security Mode (keep false for custom attributes / AI Monitoring)
+high_security = false

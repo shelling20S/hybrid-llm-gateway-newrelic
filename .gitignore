@@ -1,0 +1,28 @@
+# New Relic (ライセンスキーを含むため除外)
+newrelic.ini
+newrelic-python-agent.log
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local article draft and screenshots
+ScreenShots/
+qiita_article_newrelic_hybrid_llm.md
+
